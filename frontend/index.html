@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusPulse Pro | Smart Campus Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                CampusPulse<span>Pro.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#report" class="nav-button">Report an Issue</a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">SMARTER CAMPUS. BETTER TOMORROW.</p>
+
+            <h1>
+                Your Campus.<br>
+                Your Voice.<br>
+                <span>Our Intelligence.</span>
+            </h1>
+
+            <p class="hero-description">
+                An intelligent campus issue management platform
+                powered by Artificial Intelligence.
+                Report problems, discover insights and
+                create a better campus experience.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#report" class="primary-button">
+                    Report an Issue →
+                </a>
+
+                <a href="#features" class="secondary-button">
+                    Explore Features
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="card-heading">
+                Campus Overview
+            </div>
+
+            <div class="stat">
+    <h2 id="totalReported">0</h2>
+    <p>Total Issues Reported</p>
+</div>
+
+<div class="stat">
+    <h2 id="totalResolved">0</h2>
+    <p>Issues Resolved</p>
+</div>
+
+<div class="stat">
+    <h2 id="totalHighPriority">0</h2>
+    <p>High Priority Issues</p>
+
+            </div>
+
+            <div class="status">
+                ● AI Intelligence Active
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+
+        <div class="section-heading">
+            <p>WHAT WE OFFER</p>
+            <h2>Intelligence Behind Every Solution</h2>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>🤖 AI Classification</h3>
+                <p>
+                    Automatically categorizes campus
+                    issues using an automated classification engine.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔍 Smart Detection</h3>
+                <p>
+                    Identifies similar complaints and
+                    discovers recurring campus problems.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧠 AI Knowledge Assistant</h3>
+                <p>
+                    Retrieves useful information from
+                    campus documents using Retrieves relevant information from a predefined campus knowledge base using keyword-based matching..
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Smart Analytics</h3>
+                <p>
+                    Visualizes reported issues, priorities
+                    and resolution statistics.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Student Dashboard Section -->
+    <section id="dashboard">
+
+        <div class="container">
+
+            <h2>Student Dashboard</h2>
+
+            <p>Track and manage your reported campus issues.</p>
+
+            <div class="dashboard-stats">
+
+                <div class="stat-card">
+                    <h3 id="totalIssues">0</h3>
+                    <p>Total Issues</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="pendingIssues">0</h3>
+                    <p>Pending Issues</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="resolvedIssues">0</h3>
+                    <p>Resolved Issues</p>
+                </div>
+
+            </div>
+
+            <h3 class="dashboard-heading">Reported Issues</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Issue</th>
+<th>Category</th>
+<th>Location</th>
+<th>Priority</th>
+<th>Status</th>
+<th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="issuesTableBody">
+
+                        <tr>
+                            <td colspan="6">Loading issues...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Report Issue Section -->
+    <section id="report">
+
+        <div class="container">
+
+            <h2>Report a Campus Issue</h2>
+
+            <p>
+                Help us make your campus a better place.
+                Tell us about the problem you're facing.
+            </p>
+
+            <form id="issueForm">
+
+                <label for="studentName">Student Name</label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="issueTitle">Issue Title</label>
+
+                <input
+                    type="text"
+                    id="issueTitle"
+                    placeholder="Example: Wi-Fi not working"
+                    required
+                >
+
+                <label for="category">Issue Category</label>
+
+                <select id="category" required>
+
+                    <option value="">Select Category</option>
+                    <option value="Technical">Technical</option>
+                    <option value="Infrastructure">Infrastructure</option>
+                    <option value="Maintenance">Maintenance</option>
+                    <option value="Cleanliness">Cleanliness</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+                <label for="location">Campus Location</label>
+
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Example: Block A, Room 204"
+                    required
+                >
+
+                <label for="description">Describe Your Issue</label>
+
+                <textarea
+                    id="description"
+                    placeholder="Explain the problem..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit" class="primary-button">
+                    Submit Issue →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- CAMPUS KNOWLEDGE ASSISTANT -->
+<section id="assistant">
+    <div class="container">
+        <h2>Campus Knowledge Assistant</h2>
+        <p>Ask questions about campus issues and services.</p>
+
+        <div class="assistant-box">
+            <input
+                type="text"
+                id="assistantQuestion"
+                placeholder="Ask your campus question..."
+            >
+
+            <button onclick="askAssistant()">
+                Ask Question
+            </button>
+
+            <div id="assistantAnswer">
+                Your answer will appear here.
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ANALYTICS DASHBOARD -->
+<section id="analytics">
+    <div class="container">
+
+        <h2>Campus Issue Analytics</h2>
+
+        <p>Visual insights into reported campus issues.</p>
+
+        <div class="analytics-container">
+
+            <div class="chart-card">
+                <h3>Issues by Category</h3>
+                <canvas id="categoryChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Issues by Priority</h3>
+                <canvas id="priorityChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Issue Status Overview</h3>
+                <canvas id="statusChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About CampusPulse Pro</h2>
+
+        <p>
+            <p>CampusPulse Pro is an intelligent campus issue management platform designed to simplify issue reporting, automatically categorize problems, detect similar complaints and provide useful campus insights.</p>
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 CampusPulse Pro.
+            Built with Innovation and Technology.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+[
+    {
+        "question": "How can I report a campus issue?",
+        "answer": "Open the CampusPulse Pro website, navigate to the Report an Issue section, enter your details, describe the problem and click Submit Issue."
+    },
+    {
+        "question": "How can I check my complaint status?",
+        "answer": "Open the Student Dashboard on CampusPulse Pro. You can view your reported issues and their current status, such as Pending, In Progress or Resolved."
+    },
+    {
+        "question": "How do I report a Wi-Fi problem?",
+        "answer": "Go to the Report an Issue section, select the Technical category, enter Wi-Fi as the issue title, provide your campus location and describe the problem."
+    },
+    {
+        "question": "How do I report a maintenance problem?",
+        "answer": "Use the Report an Issue form. Describe the maintenance problem, mention its location and submit your report."
+    },
+    {
+        "question": "What does Pending mean?",
+        "answer": "Pending means that the reported campus issue has been submitted but has not yet been marked as In Progress or Resolved."
+    },
+    {
+        "question": "What does In Progress mean?",
+        "answer": "In Progress means that work on the reported issue has started but the issue has not yet been marked as Resolved."
+    },
+    {
+        "question": "What does Resolved mean?",
+        "answer": "Resolved means that the reported issue has been marked as completed."
+    },
+    {
+        "question": "What is duplicate issue detection?",
+        "answer": "Duplicate issue detection identifies reports that appear similar to previously submitted campus issues, helping reduce repeated reports."
+    },
+    {
+        "question": "What is issue priority?",
+        "answer": "Issue priority indicates the urgency of a reported problem. CampusPulse Pro uses High, Medium and Low priority levels."
+    },
+    {
+        "question": "How can I report a classroom projector problem?",
+        "answer": "Open the Report an Issue form, enter Classroom Projector as the issue title, mention the classroom location and describe the problem."
+    }
+]

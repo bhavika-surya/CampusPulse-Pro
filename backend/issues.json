@@ -1,0 +1,122 @@
+[
+    {
+        "studentName": "Aarav S.",
+        "title": "Wi-Fi not working",
+        "location": "Block A",
+        "description": "Wi-Fi is not working on the second floor. Students cannot access the internet.",
+        "category": "Technical",
+        "priority": "High",
+        "status": "Pending",
+        "id": 1,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Meera K.",
+        "title": "Projector not working",
+        "location": "Block B, Room 204",
+        "description": "Projector is not working and lectures are getting delayed.",
+        "category": "Technical",
+        "priority": "High",
+        "status": "In Progress",
+        "id": 2,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Rohan T.",
+        "title": "Water cooler broken",
+        "location": "Library",
+        "description": "The water cooler near the reading hall is broken and leaking.",
+        "category": "Maintenance",
+        "priority": "Medium",
+        "status": "Pending",
+        "id": 3,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Ishita M.",
+        "title": "Fan not working",
+        "location": "Block C, Room 112",
+        "description": "Ceiling fan is not working, the classroom gets very hot.",
+        "category": "Maintenance",
+        "priority": "High",
+        "status": "Resolved",
+        "id": 4,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Kabir D.",
+        "title": "Washroom needs cleaning",
+        "location": "Block A",
+        "description": "The washroom on the ground floor is dirty and needs cleaning urgently.",
+        "category": "Cleanliness",
+        "priority": "High",
+        "status": "In Progress",
+        "id": 5,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Sneha P.",
+        "title": "Broken benches",
+        "location": "Seminar Hall",
+        "description": "Several benches are damaged and unsafe to sit on.",
+        "category": "Infrastructure",
+        "priority": "High",
+        "status": "Pending",
+        "id": 6,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Dev R.",
+        "title": "Computer lab software update",
+        "location": "Computer Lab 2",
+        "description": "Software in the lab needs an update, some computers are slow.",
+        "category": "Technical",
+        "priority": "Medium",
+        "status": "Resolved",
+        "id": 7,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Ananya G.",
+        "title": "Garbage not collected",
+        "location": "Canteen",
+        "description": "Garbage near the canteen entrance has not been cleared for two days.",
+        "category": "Cleanliness",
+        "priority": "Low",
+        "status": "Pending",
+        "id": 8,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Vikram J.",
+        "title": "Ceiling light flickering",
+        "location": "Block D, Corridor",
+        "description": "Light in the corridor keeps flickering, it is a problem at night.",
+        "category": "Maintenance",
+        "priority": "Medium",
+        "status": "Resolved",
+        "id": 9,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    },
+    {
+        "studentName": "Riya N.",
+        "title": "Classroom wall damaged",
+        "location": "Block B, Room 105",
+        "description": "There is a crack in the classroom wall near the window.",
+        "category": "Infrastructure",
+        "priority": "Medium",
+        "status": "Pending",
+        "id": 10,
+        "is_duplicate": false,
+        "similar_issue_id": null
+    }
+]
