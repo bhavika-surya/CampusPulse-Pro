@@ -2,7 +2,7 @@
 
 A campus issue management platform. Students report problems such as Wi-Fi outages, broken projectors or cleanliness issues. The system classifies each issue, detects duplicates, tracks its status, shows analytics charts, and answers common questions through a knowledge assistant.
 
-**Live demo:** [ https://campuspulse-pro.onrender.com/paste ]
+**Live demo:** [https://campuspulse-pro.onrender.com](https://campuspulse-pro.onrender.com)
 
 *Hosted on a free plan, so the first load after a quiet period can take 30-50 seconds to wake up.*
 
